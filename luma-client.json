@@ -1,0 +1,1 @@
+{"client_id":"https://li-xinwei.github.io/envo-mcp-client/luma-client.json","client_name":"Envo Networking","redirect_uris":["http://127.0.0.1:50508/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
